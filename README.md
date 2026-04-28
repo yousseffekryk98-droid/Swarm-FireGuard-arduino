@@ -280,4 +280,5 @@ Emergency interrupt: **Flame detection → immediate response** (regardless of m
 
 
 
-![WhatsApp Image 2026-03-05 at 11 42 57 PM](https://github.com/user-attachments/assets/c5dfbe16-892d-4559-a245-4798f6bc9175)
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/5b498798-6d1e-439c-8753-29bf630248c9" />
+
