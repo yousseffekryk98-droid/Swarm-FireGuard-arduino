@@ -153,9 +153,9 @@ motor.setSpeed(200); // PWM speed (0-255)
 ```cpp
 UltrasonicSensor us(trigPin, echoPin);
 FlameSensor flame(leftPin, rightPin);
-int distance = us.getDistance();        // cm
-bool fire = flame.isFlameDetected();    // global check
-bool left_fire = flame.isLeftFlame();   // independent check
+int distance = us.getDistance();        // cm!
+bool fire = flame.isFlameDetected();    // global check!
+bool left_fire = flame.isLeftFlame();   // independent check!
 ```
 
 **pump_control.h** - Water Pump Relay Control
